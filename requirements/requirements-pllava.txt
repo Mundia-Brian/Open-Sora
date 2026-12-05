@@ -142,7 +142,7 @@ protobuf==4.23.4
 psutil==5.9.4
 py-cpuinfo==9.0.0
 py7zr==0.21.0
-pyasn1==0.5.1
+pyasn1==0.6.5
 pyasn1-modules==0.3.0
 pybcj==1.0.2
 pycparser==2.21
