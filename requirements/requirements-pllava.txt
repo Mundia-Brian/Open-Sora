@@ -46,7 +46,7 @@ exceptiongroup==1.2.0
 fastapi==0.110.0
 ffmpeg==1.4
 ffmpy==0.3.2
-fiftyone==0.23.6
+fiftyone==1.17.0
 fiftyone-brain==0.16.1
 fiftyone_db==1.1.2
 filelock==3.9.0
