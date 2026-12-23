@@ -34,7 +34,7 @@ cycler==0.12.1
 dacite==1.7.0
 decorator==4.4.2
 decord==0.6.0
-deepspeed==0.14.0
+deepspeed==0.15.1
 defusedxml==0.7.1
 Deprecated==1.2.14
 dill==0.3.8
